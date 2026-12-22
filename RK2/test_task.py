@@ -5,7 +5,6 @@ from RK2 import Task
 
 class TestQueries(unittest.TestCase):
     def test_query_1(self):
-        """Отбор курсов по названию и связь один-ко-многим."""
         courses = [
             Task.Course(1, "Математический АНАЛИЗ"),
             Task.Course(2, "Курс Python"),
@@ -27,7 +26,6 @@ class TestQueries(unittest.TestCase):
         self.assertEqual(Task.query_1(courses, groups), expected)
 
     def test_query_2(self):
-        """Расчёт, округление и сортировка средней успеваемости."""
         courses = [
             Task.Course(1, "Математика"),
             Task.Course(2, "Python"),
@@ -50,7 +48,6 @@ class TestQueries(unittest.TestCase):
         self.assertEqual(Task.query_2(courses, groups), expected)
 
     def test_query_3(self):
-        """Фильтрация групп и связь многие-ко-многим без дублей."""
         courses = [
             Task.Course(1, "Математика"),
             Task.Course(2, "Python"),
