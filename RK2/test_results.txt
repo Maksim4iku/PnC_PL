@@ -1,0 +1,11 @@
+test_query_1 (RK2.test_task.TestQueries.test_query_1)
+Отбор курсов по названию и связь один-ко-многим. ... ok
+test_query_2 (RK2.test_task.TestQueries.test_query_2)
+Расчёт, округление и сортировка средней успеваемости. ... ok
+test_query_3 (RK2.test_task.TestQueries.test_query_3)
+Фильтрация групп и связь многие-ко-многим без дублей. ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
